@@ -1,0 +1,19 @@
+# AGENTS.md
+
+Implementação do https://tabnews.com.br para o https://curso.dev utilizando agentes de IA.
+
+## Stack
+
+- Next.js com App Router (`app/`), React e JavaScript (sem TypeScript)
+
+## Comandos
+
+- `npm run dev` — servidor de desenvolvimento em http://localhost:3000
+- `npm run build` — build de produção
+- `npm start` — serve o build de produção
+
+## Convenções
+
+- Manter o código mínimo e simples; seguir as convenções atuais do Next.js.
+- Fixar versões exatas ao instalar dependências (`npm install --save-exact`).
+- Textos, commits e documentação em português.

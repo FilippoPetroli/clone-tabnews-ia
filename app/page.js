@@ -4,7 +4,7 @@ async function buscarTotalDeConteudos() {
   try {
     const resposta = await fetch(
       "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_page=1",
-      { cache: "no-store" },
+      { next: { revalidate: 60 }, signal: AbortSignal.timeout(5000) },
     );
     const total = Number(resposta.headers.get("x-pagination-total-rows"));
     return resposta.ok && total ? total : null;

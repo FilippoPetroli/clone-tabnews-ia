@@ -11,6 +11,9 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 - `npm run dev` — servidor de desenvolvimento em http://localhost:3000
 - `npm run build` — build de produção
 - `npm start` — serve o build de produção
+- `npm run lint` — executa o ESLint
+- `npm run format` — formata os arquivos com o Prettier
+- `npm run format:check` — verifica a formatação sem alterar arquivos
 
 ## Convenções
 

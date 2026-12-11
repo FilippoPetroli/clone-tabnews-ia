@@ -1,0 +1,11 @@
+services:
+  database:
+    image: postgres:19.0-alpine
+    env_file:
+      - .env.development
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD", "pg_isready", "--host", "localhost"]
+      interval: 1s
+      retries: 30

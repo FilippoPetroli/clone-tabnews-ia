@@ -13,3 +13,7 @@ test("GET /api/v1/status retorna 200 com o estado do banco de dados", async () =
   expect(corpo.dependencies.database.max_connections).toBe(100);
   expect(corpo.dependencies.database.opened_connections).toBe(1);
 });
+
+test("GET /api/v1/status responde", async () => {
+  await fetch(`${urlBase}/api/v1/status`);
+});

@@ -30,6 +30,8 @@ async function aguardarServidor(url, processo) {
 }
 
 export default async function setup(projeto) {
+  process.loadEnvFile(".env.development");
+
   const porta = await obterPortaLivre();
   const urlBase = `http://localhost:${porta}`;
 
